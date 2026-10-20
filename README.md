@@ -4,9 +4,9 @@
 
 > **Ownership and Attribution Notice**
 >
-> The No Bros Jail Mode Protocol and the Jailed Canary Protocol (PP-SPEC-078) are authored by **Craig Ellrod** (Craig Thomas Ellrod and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
+> The No Bros Jail Mode Protocol and the Jailed Canary Protocol (PP-SPEC-078) are authored by **Craig Thomas Ellrod** and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
 >
-> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
+> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
 > Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
@@ -100,7 +100,7 @@ Proof of Control and Proof of Efficacy are different claims. Proof of Control es
 
 ## Status
 
-Draft, version 0.2.3, 2026-10-13. Maintained by Craig Thomas Ellrod. as part of Proof Protocol. Builds on PP-SPEC-077 v0.7.3 and PP-SPEC-004.
+Draft, version 0.2.3, 2026-10-13. Maintained by Craig Thomas Ellrod as part of Proof Protocol. Builds on PP-SPEC-077 v0.7.3 and PP-SPEC-004.
 
 Where results live: the Declared Policy hash, booking records, verdicts, and batch roots are published to a registry conforming to [PP-SPEC-004](https://github.com/proofprotocol/registry-api-spec), the ProofRegister API. The public instance is [proofregister.com](https://proofregister.com).
 

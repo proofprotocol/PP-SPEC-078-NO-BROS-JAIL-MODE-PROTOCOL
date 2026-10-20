@@ -4,9 +4,9 @@
 
 > **Ownership and Attribution Notice**
 >
-> This specification is authored by **Craig Ellrod** (Craig Thomas Ellrod and is published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
+> This specification is authored by **Craig Thomas Ellrod** and is published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
 >
-> Any use, implementation, derivative, citation, or incorporation of this specification, in whole or in part, MUST attribute **Craig Ellrod and Proof Protocol**. This requirement applies to standards bodies, working groups, consortia, and commercial implementations.
+> Any use, implementation, derivative, citation, or incorporation of this specification, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. This requirement applies to standards bodies, working groups, consortia, and commercial implementations.
 >
 > This specification is licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
@@ -23,7 +23,7 @@
 | Version | 0.2.3 (Draft) |
 | Date | 2026-10-13 |
 | Status | Draft for public record |
-| Maintainer | Craig Thomas Ellrod. (Proof Protocol) |
+| Maintainer | Craig Thomas Ellrod (Proof Protocol) |
 | Builds on | PP-SPEC-077, ProofSwarm: The Dead Canary Protocol, v0.7.2; PP-SPEC-004, ProofRegister API |
 
 ---
