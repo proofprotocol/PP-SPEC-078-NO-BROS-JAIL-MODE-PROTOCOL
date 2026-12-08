@@ -8,7 +8,7 @@
 >
 > Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
-> Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 under Part A, which grants no patent rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> Licensed under CC BY 4.0 (see LICENSE.md), which grants no patent rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
 > **Patents.** Patent terms are in [PATENT-SCHEDULE.md](PATENT-SCHEDULE.md). Claims not listed there are reserved by Craig Thomas Ellrod. Licensing: 1proofprotocol@gmail.com.
 >
@@ -97,9 +97,7 @@ Proof of Control and Proof of Efficacy are different claims. Proof of Control es
 | [AI_DISCLOSURE.md](AI_DISCLOSURE.md) | What was human-authored and what was AI-drafted |
 | [CITATION.cff](CITATION.cff) | Citation metadata |
 | [SECURITY.md](SECURITY.md) | Reporting protocol flaws |
-| [LICENSE.md](LICENSE.md) | License terms |
-| [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md) | CC BY 4.0, specification text from 0.2.4 |
-| [LICENSE-APACHE-2.0.md](LICENSE-APACHE-2.0.md) | Apache 2.0, versions before 0.2.4 |
+| [LICENSE.md](LICENSE.md) | CC BY 4.0 |
 
 ## Status
 

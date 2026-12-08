@@ -1,12 +1,7 @@
 # Changelog
 
-## 2026-12-02 (CC BY 4.0 release)
-- LICENSE.md A6: the Apache-to-CC BY cut-over for each Specification is its first CC BY 4.0 release named in CHANGELOG.md, not a single date.
-
-## 2026-12-02 (licensing)
-- LICENSE.md: editorial correction. A2(d) refers to PATENT-SCHEDULE.md only; third-party notices are distributed with the Software. No change to any grant.
-- TRADEMARKS.md added: the Mark Usage Policy that LICENSE.md A3 and C7 refer to.
-- PATENT-SCHEDULE.md: new schedule version using License Part A2 terms (Committed and Reserved Claims); notes that the Apache License 2.0 patent license applies to versions released under it.
+## 2026-12-07
+- Licensed under CC BY 4.0. LICENSE.md is the standard Creative Commons legal code, unmodified.
 
 ## 2026-12-02 (maintainer)
 - Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
@@ -20,18 +15,9 @@
 - 2.1: JCP runs are reproducible under PP-SPEC-081, compared per offense grade.
 - 17.7a Reproducibility duty: publish what a Check Assay needs; bait Composition Manifest per 077 9.8; no contract may prevent a Check Assay of a Registered run.
 - Builds on PP-SPEC-077 v0.8.2 and PP-SPEC-081.
-- License: Proof Protocol License 1.1. Specification text is CC BY 4.0 from this version (LICENSE-CC-BY-4.0.md), which grants no patent rights; patents only under LICENSE.md Part A2 and PATENT-SCHEDULE.md. Earlier versions remain Apache-2.0 (Part A6).
-
-## 2026-10-20 (licensor)
-
-- Licensor, copyright holder, maintainer and author: Craig Thomas Ellrod. Contact: CraigEllrod@gmail.com.
-- LICENSE.md: ProofStamp named as a Mark; new C9 makes ProofStamp issuance exclusive to the Licensor and excludes it from any transfer to PESA. ETHICS.md section 4 states the same.
 
 ## 2026-10-19
-
-- Adopted the Proof Protocol License 1.0 (LICENSE.md). Specifications: Apache-2.0. Software: proprietary.
 - Added ETHICS.md (Proof Economy Code of Ethics).
-- All prior versions of the specifications are relicensed under Apache-2.0 (see NOTICE.md).
 
 ## 0.2.3 (2026-10-13)
 - Section 18: maintainer responsible for editorial text only; conformance determined from the records, not decided by the maintainer

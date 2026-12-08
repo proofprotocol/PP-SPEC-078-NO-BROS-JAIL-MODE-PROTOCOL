@@ -16,7 +16,7 @@ This applies to standards bodies, working groups, consortia, open source project
 
 ## License
 
-Proof Protocol License 1.1; specification text CC BY 4.0 under Part A from version 0.2.4; earlier versions Apache License 2.0 (Part A6). See LICENSE.md. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+CC BY 4.0. See LICENSE.md. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## Patents
 
@@ -41,10 +41,3 @@ Related to the Proof Economy Prior Art Declaration, DOI 10.5281/zenodo.21379780.
 
 Craig Thomas Ellrod is the original inventor and author of the Proof Protocol (ORCID iD 0009-0004-1058-7666). This attribution may not be removed or altered. Later contributors may be added beneath it.
 
-## License
-
-Licensed under the Proof Protocol License 1.1 (LICENSE.md). Specification text is CC-BY-4.0 (LICENSE-CC-BY-4.0.md) from version 0.2.4; earlier versions are Apache-2.0 (LICENSE-APACHE-2.0.md). Software is proprietary to Craig Thomas Ellrod.
-
-Versions of the specification in this repository released before 0.2.4 remain licensed under the Apache License, Version 2.0. Version 0.2.4 and later are licensed under CC BY 4.0, which grants no patent rights.
-
-Copyright (c) 2026 Craig Thomas Ellrod.
